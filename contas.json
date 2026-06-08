@@ -1,0 +1,29 @@
+[
+    {
+        "titular": "Endrick",
+        "agencia": "16554684",
+        "numero": "7899-7",
+        "cpf": "44646168468",
+        "saldo": 0,
+        "senha": 105244,
+        "chavepix": []
+    },
+    {
+        "titular": "João",
+        "agencia": "4684898",
+        "numero": "2090-3",
+        "cpf": "46846846846",
+        "saldo": 0,
+        "senha": 162517,
+        "chavepix": []
+    },
+    {
+        "titular": "Raquel Chatonilda",
+        "agencia": "68468494",
+        "numero": "8215-6",
+        "cpf": "468494684689",
+        "saldo": 0,
+        "senha": 239441,
+        "chavepix": []
+    }
+]
